@@ -1,6 +1,6 @@
 # Versión base
 
-Queremos una versión base del sistema de gestión y red social para poder ofrecerlo a cualquier Banco de Tiempo que lo necesite y a partir de esta versión básica comenzaremos a mejorar el sistema.
+Trabajamos en una versión base del sistema de gestión primero y red social después para poder ofrecerlo a cualquier Banco de Tiempo que lo necesite y a partir de esta versión básica comenzaremos a mejorar el sistema.
 
 ## Funcionalidades Sistema gestión 
 ### Insertar/editar/borrar: 
