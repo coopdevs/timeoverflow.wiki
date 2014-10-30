@@ -133,9 +133,9 @@ $ git commit -a -m 'Message for the change'
 
 Push your change to your forked repository
 
-~~~ 
+~~~sh
 $ git push origin newfeature 
-~~~ 
+~~~
 
 Go to github and make a Pull Request (a.k.a "PR") by pressing the button in your branch (in the example 'new feature') so 
 * it gets reviewed 
