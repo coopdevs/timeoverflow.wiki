@@ -85,7 +85,7 @@ $ bundle install
 
 > Don't do a full bundle update. The gemfile specifies the versions on a best-effort basis, and it may happen that new, incompatible versions come out for some gems. If you really want to update a gem to a newer major version, update your gemfile with a stricter version requirement (`gem "rails", ">= 5.0"`) and try to install and run the app. Only then, submit a reasoned pull request for it. If the application does not run with the new version, it's very welcome to submit a change to the Gemfile, with a "minor update" version specification (`gem "rails, "~> 4.1"`) so the newer version won't be installed even in the case of an accidental update.
 
-Timeoverflow relies on environment variables for configuration. This follows the advice of <http://12factor.net> of not putting anything env-related into the repository. If you really really need to change a configuration file (some people have had problems with the `database.yml` for instance) then change it and tell `git` to ignore your changes, so it's never uploaded: `git update-index --assume-unchanged config/databse.yml`. In any case, the optimal set up would allow you to use the local posgresql server as administrator without any password, so you are able to create and manage any database without supplying any credential (this is called a `ident` authentication mechanism in pg; you can check if you are admin by just entering the `psql` console, without any credential, and executing `create database xxx;`). The database user must be admin in any case, because some of the features of activerecord need to install postgresql extensions, and you have to be admin for that.
+Timeoverflow relies on environment variables for configuration. This follows the advice of <http://12factor.net> of not putting anything env-related into the repository. If you really really need to change a configuration file (some people have had problems with the `database.yml` for instance) then change it and tell `git` to ignore your changes, so it's never uploaded: `git update-index --assume-unchanged config/database.yml`. In any case, the optimal set up would allow you to use the local posgresql server as administrator without any password, so you are able to create and manage any database without supplying any credential (this is called a `ident` authentication mechanism in pg; you can check if you are admin by just entering the `psql` console, without any credential, and executing `create database xxx;`). The database user must be admin in any case, because some of the features of activerecord need to install postgresql extensions, and you have to be admin for that.
 
 > Email sending is disabled in rails in development mode, you can see the emails body in the log file. 
 
@@ -94,7 +94,7 @@ Create and initialize the database with `bin/rake db:setup`.
 > NOTE: If you were forced to use DATABASE_URL instead of individual environment variables you should change the DATABASE_URL accordingly to point to the right DB (e.g timeoverflow_test) for each of the last two sentences.
 Run db:seed in all environments
 
-Create a local link named upstream to the original source, to get updates or rebase your local master from main repository)
+Create a local link named upstream to the original source, to get updates or rebase your local master from main repository
 
 ~~~sh
 $ git remote add upstream https://github.com/coopdevs/timeoverflow.git
