@@ -1,7 +1,7 @@
 TimeOverflow New Developer Contributor - Getting Started Guide
 ==============================================================
 
-_by @danimacho72 and other contributors_
+_by @danielmacho72 and other contributors_
 
 Welcome to the TimeOverflow Open Source application development team!
  
