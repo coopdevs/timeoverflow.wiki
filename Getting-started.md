@@ -111,7 +111,7 @@ $ cd railsprojects/timeoverflow
 $ git checkout master
 $ git pull upstream master
 $ bundle install
-$ rake db:migrate
+$ bin/rake db:migrate
 ~~~
 
 Create a branch locally for a new feature or bug fix
