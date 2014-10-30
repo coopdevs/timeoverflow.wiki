@@ -142,7 +142,7 @@ Go to github and make a Pull Request (a.k.a "PR") by pressing the button in your
 * it gets pushed to preproduction
 * it gets validated (UAT)
 
-Should your change have bugs you will be asked to correct them (Go back to point #3)
+Should your change have bugs you will be asked to correct them (Go back to point "Work on it and make any commits")
 
 > Important - You do not need to create a new PR every time you add a change. A pull request will follow all the commits you will do on a specific branch until it's closed, so you just need to push them on your github repository and they will appear in the pull request. The pull request is the place to discuss and analyze the code and the feature, so the conversation should stay focused.
 
@@ -155,7 +155,7 @@ $ git checkout master
 $ git pull upstream master
 ~~~
 
-c)  then rebase other branches you were working on while you were waiting for the merge
+then rebase other branches you were working on while you were waiting for the merge
  
 ~~~ 
 $ git checkout new_feature_I_was_working_while_waiting_for_the_merge
