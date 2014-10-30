@@ -26,7 +26,7 @@ See all gem files and version used here
 ### Haven't got Mac OSX or Linux? Just have Windows!!!?
 
 mmmm... You will then have problems setting up the right development environment in Windows. 
-We are testing in parallel and finding a lot of problems. We documenting our journey here though (see Windows section). 
+We are testing in parallel and finding a lot of problems. We are documenting our journey though. 
 
 So far we have managed to get a new pg gem version that corrects a problem when using ruby 2.1.3.
 
