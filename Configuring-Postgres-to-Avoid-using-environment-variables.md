@@ -4,7 +4,7 @@ NOTE: That is fine for a development environment but should not be used for prod
 
 Steps in a development/test environment (e.g Vagrant)
 
-# Search for pg_hba.conf
+## Search for pg_hba.conf
 
 ~~~sh
 $ cd /
@@ -12,7 +12,7 @@ $ sudo find . -name "pg_hba.conf" -print
 $ cd <path>
 ~~~
 
-# Update pg_hba.conf
+## Update pg_hba.conf
 
 ~~~sh
 $ sudo nano pg_hba.conf
@@ -21,19 +21,19 @@ $ sudo nano pg_hba.conf
 * replace 'postgres' by 'all' 
 * replace any 'peer' by 'trust'
 
-# Switch to postgres user
+## Switch to postgres user
 
 ~~~sh
  $ sudo -u postgres -i
 ~~~
 
-# Run psql command
+## Run psql command
 
 ~~~sh
 $ psql 
 ~~~
 
-# Create new ROLE in psql 
+## Create new ROLE in psql 
 
 With same name than Linux user that will run rails but without password
 
@@ -42,7 +42,7 @@ With same name than Linux user that will run rails but without password
 ROLE
 ~~~
 
-# If previous database were created, grant this new user complete privileges 
+## If previous database were created, grant this new user complete privileges 
 
 ~~~
 -# GRANT ALL PRIVILEGES ON DATABASE timeoverflow_development to vagrant;
@@ -50,7 +50,7 @@ ROLE
 -# GRANT ALL PRIVILEGES ON DATABASE timeoverflow_production to vagrant;
 ~~~
 
-# You are done!
+## You are done!
 
 **et voilà...** when you do now:
 
@@ -59,4 +59,3 @@ rake db:migrate
 ~~~
 
 you are using now the current user with all privileges and without password, so no need for environment variables 
-
