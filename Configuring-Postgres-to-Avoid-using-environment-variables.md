@@ -10,13 +10,16 @@ Steps in a development/test environment (e.g Vagrant)
 $ cd /
 $ sudo find . -name "pg_hba.conf" -print
 $ cd <path>
-$ sudo nano pg_hba.conf
 ~~~
 
 # Update pg_hba.conf
 
-* change 'postgres' by 'all' 
-* change any 'peer' by 'trust'
+~~~sh
+$ sudo nano pg_hba.conf
+~~~
+
+* replace 'postgres' by 'all' 
+* replace any 'peer' by 'trust'
 
 # switch to postgres user
 
