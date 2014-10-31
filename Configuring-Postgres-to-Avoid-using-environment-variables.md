@@ -21,7 +21,7 @@ $ sudo nano pg_hba.conf
 * replace 'postgres' by 'all' 
 * replace any 'peer' by 'trust'
 
-# switch to postgres user
+# Switch to postgres user
 
 ~~~sh
  $ sudo -u postgres -i
