@@ -38,16 +38,16 @@ $ psql
 With same name than Linux user that will run rails but without password
 
 ~~~
--# CREATE USER **vagrant** WITH SUPERUSER CREATEROLE CREATEDB;
+-# CREATE USER vagrant WITH SUPERUSER CREATEROLE CREATEDB;
 ROLE
 ~~~
 
 # If previous database were created, grant this new user complete privileges 
 
 ~~~
--# GRANT ALL PRIVILEGES ON DATABASE **timeoverflow_development** to **vagrant**;
--# GRANT ALL PRIVILEGES ON DATABASE **timeoverflow_test** to **vagrant**;
--# GRANT ALL PRIVILEGES ON DATABASE **timeoverflow_production** to **vagrant**;
+-# GRANT ALL PRIVILEGES ON DATABASE timeoverflow_development to vagrant;
+-# GRANT ALL PRIVILEGES ON DATABASE timeoverflow_test to vagrant;
+-# GRANT ALL PRIVILEGES ON DATABASE timeoverflow_production to vagrant;
 ~~~
 
 # You are done!
