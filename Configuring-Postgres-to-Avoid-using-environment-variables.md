@@ -18,8 +18,8 @@ $ cd <path>
 $ sudo nano pg_hba.conf
 ~~~
 
-* replace 'postgres' by 'all' 
-* replace any 'peer' by 'trust'
+* replace **'postgres'** by **'all'**
+* replace any **'peer'** by **'trust'**
 
 ## Switch to postgres user
 
