@@ -37,6 +37,8 @@ $ psql
 
 With same name than Linux user that will run rails but without password
 
+> In this example we are using user 'vagrant' but change it for your Linux user name 'john' or whatever it may be
+
 ~~~
 -# CREATE USER vagrant WITH SUPERUSER CREATEROLE CREATEDB;
 ROLE
