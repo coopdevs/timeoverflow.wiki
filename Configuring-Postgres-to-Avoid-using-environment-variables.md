@@ -2,7 +2,7 @@ In development environment you can grant privileges to all users by updating pg_
 
 > That is fine for a development environment but should not be used for production where $DATABASE_URL environment variable should be used
 
-Steps in a development/test environment (e.g Vagrant)
+Steps in a development/test environment (e.g Vagrant) follow:
 
 ## Search for pg_hba.conf
 
