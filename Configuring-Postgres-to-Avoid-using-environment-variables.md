@@ -15,8 +15,8 @@ $ sudo nano pg_hba.conf
 
 # Update pg_hba.conf
 
-a) change 'postgres' by 'all' 
-b) change any 'peer' by 'trust'
+* change 'postgres' by 'all' 
+* change any 'peer' by 'trust'
 
 # switch to postgres user
 
@@ -45,7 +45,9 @@ ROLE
 -# GRANT ALL PRIVILEGES ON DATABASE timeoverflow_production to vagrant;
 ~~~
 
-et voilà... when you do now:
+# You are done!
+
+**et voilà...** when you do now:
 
 ~~~
 rake db:migrate
