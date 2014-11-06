@@ -20,6 +20,7 @@ TimeOverflow is based (among others) in following components
 * RSpec 2.14.x for testing
 * Devise 3.2.4 for authentication
 * PostgreSQL 9.2 database 
+* Inherited Resources 1.4.1 - See [this video](http://railscasts.com/episodes/230-inherited-resources) about it
 
 See all gem files and version used here
 
