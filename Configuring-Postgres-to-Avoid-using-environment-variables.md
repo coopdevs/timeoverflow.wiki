@@ -1,6 +1,6 @@
 In development environment you can grant privileges to all users by updating pg_hba.conf and you will need to create a ROLE without password equal to the Linux user running rails
 
-> That is fine for a development environment but should not be used for production where $DATABASE_URL environment variable should be used
+> That is fine for a development environment but should not be used for production where $DATABASE_URL environment variable should be used instead
 
 Steps in a development/test environment (e.g Vagrant) follow:
 
