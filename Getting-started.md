@@ -14,7 +14,7 @@ TimeOverflow is based (among others) in following components
 * Ruby 2.1.x. 
 * Ruby-on-Rails 4.1.1
 * Thin 1.6.2 Webserver
-* Bootstrap 3.1.0
+* Bootstrap 3.1.0 - See [this video](http://railscasts.com/episodes/328-twitter-bootstrap-basics?autoplay=true) to get started with bootstrap
 * AngularJS 1.2.16
 * Haml 4.0.5 for Views
 * RSpec 2.14.x for testing
