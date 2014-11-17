@@ -24,7 +24,7 @@ TimeOverflow is based (among others) in following components
  
 > NOTE: Inherited Resources will be removed shortly from TimeOverflow and we will be just using has_scope functionality from related gem
 
-* Capybara 2.4.4 for front-end regression testing (in some test cases so far)
+* Capybara 2.4.4 for front-end regression testing (only in few test cases so far)
 
 > If you see any errors in Mac OSX Mavericks when doing bundle install related with Capybara or dependent Nokogiri gem perform following steps
 
