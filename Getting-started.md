@@ -21,8 +21,9 @@ TimeOverflow is based (among others) in following components
 * Capybara 2.4.4 for front-end regression testing (in some test cases so far)
 * Devise 3.2.4 for authentication
 * PostgreSQL 9.2 database 
-* Inherited Resources 1.4.1 - See [this video](http://railscasts.com/episodes/230-inherited-resources) about it 
-### Inherited Resources will be removed shortly from TimeOverflow and we will be just using has_scope functionality from related gem
+* Inherited Resources 1.4.1 - See [this video](http://railscasts.com/episodes/230-inherited-resources) about it
+ 
+> NOTE: Inherited Resources will be removed shortly from TimeOverflow and we will be just using has_scope functionality from related gem
 
 See all gem files and version used here
 
