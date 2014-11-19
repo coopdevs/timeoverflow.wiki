@@ -76,6 +76,8 @@ Step-by-step guide to get ready for development
   
   > You can also practise GIT commands following this tutorial http://gitimmersion.com 
 
+  > Take also a look at http://gitready.com/ where based on your level of GIT knowledge (begginner, intermediate, advanced) you will find patterns to typical situations in GIT and how to resolve them
+
 * Create an account at github (free) and make a fork (<https://help.github.com/articles/fork-a-repo/>) of the main repository for TimeOverflow.
 
 * Clone your fork repository in a folder on your system.
