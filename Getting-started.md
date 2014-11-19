@@ -71,6 +71,7 @@ Step-by-step guide to get ready for development
 * Install GIT
 
   > Haven't used GIT? Look at this free 30 minutes interactive tutorial called [TryGIT](https://www.codeschool.com/courses/try-git)
+  > You can also look at this interactive cheatsheet on how different GIT commands affect per each repository area: http://www.ndpsoftware.com/git-cheatsheet.html
 
 * Create an account at github (free) and make a fork (<https://help.github.com/articles/fork-a-repo/>) of the main repository for TimeOverflow.
 
