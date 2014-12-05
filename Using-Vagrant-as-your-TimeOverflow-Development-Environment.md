@@ -11,7 +11,8 @@ Using GIT get latest source code from your forked copy of coopdevs/timeoverflow
 ## Download and install Vagrant
 
 Go to [Vagrant](https://www.vagrantup.com) and follow the guide to download it for your OS system.
-Note so far we only support 64bit workstations. We will soon support 32bits too.
+
+>Note so far we only support 64bit workstations. We will soon support 32bits too.
 
 ## Download and install VirtualBox
 
