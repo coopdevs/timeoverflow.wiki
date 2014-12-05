@@ -51,7 +51,7 @@ However there is another problem using eventmachine gem (dependency)
 
 Note for Windows Users
 
-> At this moment (2014-10-28), we are working at the same time to setup a Vagrant VM so we have a base for development to start developing with all components as in production and ready since day one. This Vagrant VMs can be run in Windows too. We will inform as soon as we have that ready. More about Vagrant: http://www.vagrantup.com http://railscasts.com/episodes/292-virtual-machines-with-vagrant?autoplay=true
+> Use Vagrant as your Development Environment. See the document on how to set it up in this wiki
  
 Step-by-step guide to get ready for development
 -----------------------------------------------
