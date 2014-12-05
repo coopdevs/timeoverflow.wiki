@@ -25,7 +25,7 @@ At this point just go to the TimeOverflow root folder and run
 
 The first time you run this command will take approximately 45 minutes as it has to download the Linux Ubuntu image from [Vagrant Cloud](https://vagrantcloud.com) and automatically install all dependencies for your development environment to work (RVM, Ruby 2.1.4 , PostgreSQL, all needed Gems, create databases, migrations and seeds in all environments)
 
-NOTE: If for any reason the process would stop, next time you run that command it will not continue the provisioning. You have to specify that explicitly by entering 
+> If for any reason the process would stop, next time you run that command it will not continue the provisioning. You have to specify that explicitly by entering 
 
     vagrant provision
 
@@ -55,7 +55,7 @@ Even when you want to test your changes you can run rails server and access from
 
 Then go to your browser and open http://localhost:3000 to see the changes in front of you 
 
-NOTE: if that port is in use in your machine, that may be changed to another port number (review the new port when the image boots up after vagrant up command)
+> if that port is in use in your machine, that may be changed to another port number (review the new port when the image boots up after vagrant up command)
 
 Once you are done you can commit your changes 
 
