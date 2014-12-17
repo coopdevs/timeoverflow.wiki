@@ -1,7 +1,7 @@
 TimeOverflow New Developer Contributor - Getting Started Guide
 ==============================================================
 
-_by @danielmacho72 and other contributors_
+_by [@danielmacho72](http://www.about.me/daniel.macho) and other contributors_
 
 Welcome to the TimeOverflow Open Source application development team!
  
@@ -12,7 +12,7 @@ Preparation steps
 
 TimeOverflow is based (among others) in following components
 * Ruby 2.1.x. 
-* Ruby-on-Rails 4.1.1
+* Ruby-on-Rails 4.1.1 - Planning to move to 4.2 as soon as possible
 * Thin 1.6.2 Webserver
 * Bootstrap 3.1.0 - See [this video](http://railscasts.com/episodes/328-twitter-bootstrap-basics?autoplay=true) to get started with bootstrap
 * AngularJS 1.2.16
@@ -145,7 +145,7 @@ $ git checkout -b newfeature
 
 Work on it and make any commits as you are moving forward.
  
-> You can use Atom as your RoR IDE. It is very similar to [Sublime](http://blog.codeclimate.com/blog/2012/06/21/sublime-text-2-for-ruby/) but open source, free (Sublime v2 as well) and has many plug-ins. If you want a typical IDE you could try RubyMine, that is very expensive and bloated.
+> You can use [Atom](http://www.atom.io/) as your RoR IDE. It is very similar to [Sublime](http://blog.codeclimate.com/blog/2012/06/21/sublime-text-2-for-ruby/) but open source, free (Sublime v2 as well) and has many plug-ins. If you want a typical IDE you could try RubyMine, that is very expensive and bloated.
 
 ~~~
 $ git add .
