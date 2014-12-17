@@ -145,7 +145,7 @@ $ git checkout -b newfeature
 
 Work on it and make any commits as you are moving forward.
  
-> You can use Atom as your RoR IDE. It is very similar to Sublime but open source, free and has many plug-ins. If you want a typical IDE you could try RubyMine, that is very expensive and bloated.
+> You can use Atom as your RoR IDE. It is very similar to [Sublime](http://blog.codeclimate.com/blog/2012/06/21/sublime-text-2-for-ruby/) but open source, free (Sublime v2 as well) and has many plug-ins. If you want a typical IDE you could try RubyMine, that is very expensive and bloated.
 
 ~~~
 $ git add .
