@@ -11,8 +11,9 @@ Preparation steps
 -----------------
 
 TimeOverflow is based (among others) in following components
-* Ruby 2.2.x. 
-* Ruby-on-Rails 4.2.x
+* Ruby 2.2.x.
+* Bundler 1.10.6 minimum **very important**
+* Rails 4.2.x
 * Thin 1.6.2 Webserver
 * Bootstrap 3.x (planning to move to 4.x as soon as it's stable enough)(http://railscasts.com/episodes/328-twitter-bootstrap-basics?autoplay=true) to get started with bootstrap
 * AngularJS 1.2.16
