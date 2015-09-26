@@ -11,47 +11,21 @@ Preparation steps
 -----------------
 
 TimeOverflow is based (among others) in following components
-* Ruby 2.1.x. 
-* Ruby-on-Rails 4.1.1 - Planning to move to 4.2 as soon as possible
+* Ruby 2.2.x. 
+* Ruby-on-Rails 4.2.x
 * Thin 1.6.2 Webserver
-* Bootstrap 3.1.0 - See [this video](http://railscasts.com/episodes/328-twitter-bootstrap-basics?autoplay=true) to get started with bootstrap
+* Bootstrap 3.x (planning to move to 4.x as soon as it's stable enough)(http://railscasts.com/episodes/328-twitter-bootstrap-basics?autoplay=true) to get started with bootstrap
 * AngularJS 1.2.16
 * Haml 4.0.5 for Views
-* RSpec 2.14.x for testing
+* RSpec and Cucumber for testing
 * Devise 3.2.4 for authentication
-* PostgreSQL 9.2 database 
-* Inherited Resources 1.4.1 - See [this video](http://railscasts.com/episodes/230-inherited-resources) about it
- 
-> NOTE: Inherited Resources will be removed shortly from TimeOverflow and we will be just using has_scope functionality from related gem
+* PostgreSQL 9.3 database 
 
-* Capybara 2.4.4 for front-end regression testing (only in few test cases so far)
-
-> If you see any errors in Mac OSX Mavericks when doing bundle install related with Capybara or dependent Nokogiri gem perform following steps
-
-~~~sh
-$ sudo brew install libxml2 libxslt
-$ sudo brew link --force libxml2 libxslt
-$ gem install nokogiri -- --use-system-libraries --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.9.sdk/usr/include/libxml2
-$ gem install capybara
-$ bundle install
-~~~
-
-See all gem files and version used here
+> If you see any errors in Mac OS X when when installing native gems (`nokogiri`, `pg`, `gherkin`...), first make sure you have the latest XCode installed and open it (it will prompt for a license agreement for the compilers). If that doesn't help, try reinstalling ruby with all the base libraries (xml, ssl, xslt, see the documentation for rbenv for how to reinstall a ruby). Typically all rubies have to be reinstalled and recompiled after a big operating system upgrade, as the old rubies have been linked to old versions of the libraries.
 
 ### Haven't got Mac OSX or Linux? Just have Windows!!!?
 
-mmmm... You will then have problems setting up the right development environment in Windows. 
-We are testing in parallel and finding a lot of problems. We are documenting our journey though. 
-
-So far we have managed to get a new pg gem version that corrects a problem when using ruby 2.1.3.
-
-> See last comments at https://bitbucket.org/ged/ruby-pg/issue/62/attempt-to-install-pg-following
-
-However there is another problem using eventmachine gem (dependency)
-
-Note for Windows Users
-
-> Use Vagrant as your Development Environment. See the document on how to set it up in this wiki
+Sorry.
  
 Step-by-step guide to get ready for development
 -----------------------------------------------
