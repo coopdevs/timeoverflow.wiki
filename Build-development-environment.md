@@ -33,7 +33,7 @@
 
         # /etc/ansible/hosts
         [timeoverflow-dev]
-        10.0.3.106
+        10.0.3.106 ansible_connection=local
 
 3. Enter through SSH into the container:
 
