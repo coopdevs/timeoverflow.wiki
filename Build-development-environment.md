@@ -20,9 +20,47 @@
 
         NAME           STATE    IPV4        IPV6  GROUPS  AUTOSTART
         -----------------------------------------------------------
-        timeoverflow_dev  RUNNING  10.0.3.2  -     -       NO
+        timeoverflow_dev  RUNNING  10.0.3.106  -     -       NO
 
     Fix your network configuration if you don't get an IP address for your container.
 5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
-        > ssh-copy-id ubuntu@10.0.3.2
+        > ssh-copy-id ubuntu@10.0.3.106
+
+### Ansible setup
+1. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu) for your GNU/Linux distribution
+2. Add the container IP to the list of Ansible's hosts:
+
+        # /etc/ansible/hosts
+        [development]
+        10.0.3.106
+
+3. Enter through SSH into the container:
+
+        > ssh ubuntu@10.0.3.106
+
+4. From inside the container install Ansible's dependency Python 2.7 (remember that the default ubuntu password is `ubuntu`):
+
+        > sudo apt-get install python2.7
+        > sudo ln -s /usr/bin/python2.7 /usr/bin/python
+
+5. Exit the container using CTRL^D and run the Ansible playbook from the `provisioning` directory. It will ask for the ubuntu sudo password:
+
+        > ansible-playbook development.yml
+
+### Backend application setup (Ruby on Rails)
+1. Enter through SSH into the container:
+
+        > ssh ubuntu@10.0.3.106
+
+2. Enter the `backend` directory and install the application dependencies:
+
+        > bundle install
+
+3. Run the application:
+
+        > bundle exec rails s --binding 10.0.3.106
+
+4. Open a browser and visit the following URL:
+
+        10.0.3.106:3000
