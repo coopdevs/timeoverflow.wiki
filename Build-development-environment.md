@@ -32,7 +32,7 @@
 2. Add the container IP to the list of Ansible's hosts:
 
         # /etc/ansible/hosts
-        [development]
+        [timeoverflow-dev]
         10.0.3.106
 
 3. Enter through SSH into the container:
@@ -44,7 +44,7 @@
         > sudo apt-get install python2.7
         > sudo ln -s /usr/bin/python2.7 /usr/bin/python
 
-5. Exit the container using CTRL^D and run the Ansible playbook from the `provisioning` directory. It will ask for the ubuntu sudo password:
+5. Exit the container using CTRL^D and run the Ansible playbook from the `provisioning` directory (/timeoverflow-provisioning/). It will ask for the ubuntu sudo password:
 
         > ansible-playbook development.yml
 
