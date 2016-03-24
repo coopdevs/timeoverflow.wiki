@@ -25,4 +25,4 @@
     Fix your network configuration if you don't get an IP address for your container.
 5. Copy your SSH key into the default container user:
 
-        > ssh-copy-id ubuntu@10.0.3.106
+        > ssh-copy-id ubuntu@10.0.3.2
