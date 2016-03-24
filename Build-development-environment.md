@@ -23,6 +23,6 @@
         timeoverflow_dev  RUNNING  10.0.3.2  -     -       NO
 
     Fix your network configuration if you don't get an IP address for your container.
-5. Copy your SSH key into the default container user:
+5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
         > ssh-copy-id ubuntu@10.0.3.2
