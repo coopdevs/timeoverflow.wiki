@@ -8,7 +8,7 @@
         > git clone https://github.com/coopdevs/timeoverflow.git
         > git clone https://username@bitbucket.org/rewritten/timeoverflow-provisioning.git
 
-3. Modify the shared filesystem part of the timeoverflow-provisioning `/lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to lxc directory)
+3. Modify the shared filesystem part of the timeoverflow-provisioning `/lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to your lxc directory)
 
 4. From the `provisioning` directory (~/timeoverflow-provisioning/lxc/config) run:
 
