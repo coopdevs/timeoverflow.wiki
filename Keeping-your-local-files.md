@@ -21,6 +21,8 @@ In this case, setting the `SECRET_TOKEN` variable will override the default.
 
 Mixing in YAML and ERB is supported by Rails, but it's sort of abusing both languages. In any case it's quite standard to have YAML files with embedded ERB, so there it goes.
 
+As we are using the `dotenv` gem, one cam simply set their ENV variable there, with one caveat: Rails is started just before loading that file, so the variable might not be loaded yet at the right time. This is the case of variables used in the `config/database.yml` file, which is loaded and parsed before the `.env`, so for instance `DATABASE_USER` cannot be set up in the `.env` file.
+
 ### Special files that can be skipped
 
 The last way can be used when the app already expects the file to be skipped under certain conditions.
