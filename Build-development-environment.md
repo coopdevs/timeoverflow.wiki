@@ -1,25 +1,26 @@
 ### LXC Setup
 1. Install [LXC](https://linuxcontainers.org/lxc/introduction/) tools for your GNU/Linux distribution and setup network configuration. For [Ubuntu](https://help.ubuntu.com/lts/serverguide/lxc.html) :
 
-        >sudo apt-get install lxc
+        > sudo apt-get install lxc
 
 2. Clone repos TimeOverflow and TimeOverflow Provisioning:
 
-        > git clone git@github:coopdevs/timeoverflow.git
-        > git clone https://usersname@bitbucket.org/rewritten/timeoverflow-provisioning.git
+        > git clone https://github.com/coopdevs/timeoverflow.git
+        > git clone https://username@bitbucket.org/rewritten/timeoverflow-provisioning.git
 
-3. Modify the shared filesystem part of the `provisioning/ubuntu.custom.conf` file to reflect the actual path of your directories
-4. From the `provisioning` directory run:
+3. Modify the shared filesystem part of the timeoverflow-provisioning `/lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to lxc directory)
 
-        > sudo lxc-create --name project_1_dev -f ubuntu.custom.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
-        > sudo lxc-start --name project_1_dev
+4. From the `provisioning` directory (~/timeoverflow-provisioning/lxc/config) run:
+
+        > sudo lxc-create --name timeoverflow_dev -f ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
+        > sudo lxc-start --name timeoverflow_dev
         > sudo lxc-ls --fancy
 
     The last command should show you the list of existing LXC containers in your machine, something like the following:
 
         NAME           STATE    IPV4        IPV6  GROUPS  AUTOSTART
         -----------------------------------------------------------
-        project_1_dev  RUNNING  10.0.3.106  -     -       NO
+        timeoverflow_dev  RUNNING  10.0.3.2  -     -       NO
 
     Fix your network configuration if you don't get an IP address for your container.
 5. Copy your SSH key into the default container user:
