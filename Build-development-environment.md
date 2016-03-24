@@ -46,7 +46,7 @@
 
 5. Exit the container using CTRL^D and run the Ansible playbook from the `provisioning` directory (/timeoverflow-provisioning/). It will ask for the ubuntu sudo password:
 
-        > ansible-playbook development.yml
+        > ansible-playbook development.yml -u ubuntu
 
 ### Backend application setup (Ruby on Rails)
 1. Enter through SSH into the container:
