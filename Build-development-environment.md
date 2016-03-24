@@ -3,7 +3,7 @@
 
         > sudo apt-get install lxc
 
-2. Clone repos TimeOverflow and TimeOverflow Provisioning:
+2. [Git](https://help.ubuntu.com/lts/serverguide/git.html#git-installation) clone repos TimeOverflow and TimeOverflow Provisioning:
 
         > git clone https://github.com/coopdevs/timeoverflow.git
         > git clone https://username@bitbucket.org/rewritten/timeoverflow-provisioning.git
