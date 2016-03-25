@@ -13,7 +13,7 @@
 4. From the `provisioning` directory (~/timeoverflow-provisioning/lxc/config) run:
 
         > sudo lxc-create --name timeoverflow_dev -f ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
-        > sudo lxc-start --name timeoverflow_dev
+        > sudo lxc-start --name timeoverflow_dev -d
         > sudo lxc-ls --fancy
 
     The last command should show you the list of existing LXC containers in your machine, something like the following:
