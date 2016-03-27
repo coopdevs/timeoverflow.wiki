@@ -10,7 +10,7 @@
 
 3. Modify the shared filesystem part of the timeoverflow-provisioning `timeoverflow-provisioning/lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to your lxc directory). For Ubuntu you shoud change too `lxc.network.link = lxcbr0`
 
-4. From the `provisioning` directory (~/timeoverflow-provisioning/lxc/config) run:
+4. From the provisioning lxc config directory (`~/timeoverflow-provisioning/lxc/config`) run:
 
         > sudo lxc-create --name timeoverflow_dev -f ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
         > sudo lxc-start --name timeoverflow_dev -d
