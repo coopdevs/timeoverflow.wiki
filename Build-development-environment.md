@@ -8,7 +8,7 @@
         > git clone https://github.com/coopdevs/timeoverflow.git
         > git clone https://username@bitbucket.org/rewritten/timeoverflow-provisioning.git
 
-3. Modify the shared filesystem part of the timeoverflow-provisioning `/lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to your lxc directory). For Ubuntu you shoud change too `lxc.network.link = lxcbr0`
+3. Modify the shared filesystem part of the timeoverflow-provisioning `timeoverflow-provisioning/lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to your lxc directory). For Ubuntu you shoud change too `lxc.network.link = lxcbr0`
 
 4. From the `provisioning` directory (~/timeoverflow-provisioning/lxc/config) run:
 
@@ -33,8 +33,7 @@
 
         # /etc/ansible/hosts
         [timeoverflow-dev]
-        10.0.3.106 ansible_connection=local
-
+        10.0.3.106 ansible_connection=ssh ansible_ssh_user=ubuntu
 3. Enter through SSH into the container:
 
         > ssh ubuntu@10.0.3.106
