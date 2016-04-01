@@ -43,7 +43,7 @@
         > sudo apt-get install python2.7
         > sudo ln -s /usr/bin/python2.7 /usr/bin/python
 
-5. Exit the container using CTRL^D and run the Ansible playbook from the `provisioning` directory (/timeoverflow-provisioning/). It will ask for the ubuntu sudo password:
+5. Exit the container using CTRL^D and run the Ansible playbook from the timeoverflow-provisioning directory. It will ask for the ubuntu sudo password:
 
         > ansible-playbook development.yml -u ubuntu -K
 
