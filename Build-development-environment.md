@@ -33,7 +33,7 @@
 
         # /etc/ansible/hosts
         [timeoverflow-dev]
-        10.0.3.106 ansible_connection=ssh ansible_ssh_user=ubuntu
+        10.0.3.106
 3. Enter through SSH into the container:
 
         > ssh ubuntu@10.0.3.106
