@@ -34,6 +34,7 @@
         # /etc/ansible/hosts
         [timeoverflow-dev]
         10.0.3.106
+
 3. Enter through SSH into the container:
 
         > ssh ubuntu@10.0.3.106
@@ -41,11 +42,13 @@
 4. From inside the container install Ansible's dependency Python 2.7 (remember that the default ubuntu password is `ubuntu`):
 
         > sudo apt-get install python2.7
-        > sudo ln -s /usr/bin/python2.7 /usr/bin/python
+        > sudo ln -s /usr/bin/python2.7 /usr/bin/python 
 
 5. Exit the container using CTRL^D and run the Ansible playbook from the timeoverflow-provisioning directory. It will ask for the ubuntu sudo password:
 
         > ansible-playbook development.yml -u ubuntu -K
+
+NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
 
 ### Backend application setup (Ruby on Rails)
 1. Enter through SSH into the container and enter in timeoverflow directory:
@@ -69,4 +72,4 @@
 
         10.0.3.106:3000
 
-You can sing in as a Admin "admin@example.com" "1234test" or as a User "user@example.com" "1234test"
+You can sing in as a Admin `admin@example.com` `1234test` or as a User `user@example.com` `1234test`
