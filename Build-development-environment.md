@@ -68,3 +68,5 @@
 4. Open a browser and visit the following URL:
 
         10.0.3.106:3000
+
+You can sing in as a Admin "admin@example.com" "1234test" or as a User "user@example.com" "1234test"
