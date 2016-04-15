@@ -48,13 +48,14 @@
         > ansible-playbook development.yml -u ubuntu -K
 
 ### Backend application setup (Ruby on Rails)
-1. Enter through SSH into the container:
+1. Enter through SSH into the container and enter in TimeOverflow directory:
 
         > ssh ubuntu@10.0.3.106
+        > cd TimeOverflow
 
 2. Enter the `backend` directory and install the application dependencies:
 
-        > bundle install
+        > bundle install --path vendor/bundle
 
 3. Run the application:
 
