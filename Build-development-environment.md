@@ -57,9 +57,9 @@
 
         > bundle install --path vendor/bundle
 
-3. Install database
-
-
+3. Setup database
+      
+        > bundle exec rake db:setup
 
 3. Run the application:
 
