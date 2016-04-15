@@ -57,6 +57,10 @@
 
         > bundle install --path vendor/bundle
 
+3. Install database
+
+
+
 3. Run the application:
 
         > bundle exec rails s --binding 10.0.3.106
