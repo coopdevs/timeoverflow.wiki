@@ -26,8 +26,7 @@
 5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
         > ssh-copy-id ubuntu@10.0.3.106
-
-When prompted for a password use the container `ubuntu` user default password, which is `ubuntu`.
+   When prompted for a password use the container `ubuntu` user default password, which is `ubuntu`.
 
 ### Ansible setup
 1. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu) for your GNU/Linux distribution
