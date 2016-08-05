@@ -36,13 +36,14 @@
         [timeoverflow-dev]
         10.0.3.106
 
-3. install Ansible's dependency Python 2.7 in the container:
+3. Install Ansible's dependency Python 2.7 in the container:
 
         > sudo lxc-attach -n timeoverflow-dev -- sudo apt install -y python2.7
 
 4. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
+
         > git submodule update --init --recursive
-        > ansible-playbook development.yml -u ubuntu -K
+        > ansible-playbook development.yml -u ubuntu -K -i hosts
 
 NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
 
