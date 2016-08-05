@@ -30,11 +30,13 @@
 
 ### Ansible setup
 1. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu) >= 2.1 for your GNU/Linux distribution
-2. Add the container IP to the list of Ansible's hosts:
+2. Add the container IP to the list of host aliases:
 
-        # /etc/ansible/hosts
-        [timeoverflow-dev]
-        10.0.3.106
+        # /etc/hosts
+        ...
+        10.0.3.106    timeoverflow-dev
+        ...
+        
 
 3. Install Ansible's dependency Python 2.7 in the container:
 
@@ -43,7 +45,7 @@
 4. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
 
         > git submodule update --init --recursive
-        > ansible-playbook development.yml -u ubuntu -K -i hosts
+        > ansible-playbook development.yml -u ubuntu -i hosts --ask-sudo-pass --ask-vault-pas
 
 NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
 
