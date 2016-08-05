@@ -43,7 +43,6 @@
 4. From inside the container install Ansible's dependency Python 2.7 (remember that the default ubuntu password is `ubuntu`):
 
         > sudo apt-get install python2.7
-        > sudo ln -s /usr/bin/python2.7 /usr/bin/python 
 
 5. Exit the container using CTRL^D and run the Ansible playbook from the timeoverflow-provisioning directory. It will ask for the ubuntu sudo password:
 
