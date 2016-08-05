@@ -34,7 +34,7 @@
 
         # /etc/hosts
         ...
-        10.0.3.106    timeoverflow-dev
+        10.0.3.106    local.timeoverflow.org
         ...
         
 
@@ -69,6 +69,6 @@ NOTE: If you have a debian based distribution is possible that in your `/etc/ssh
 
 4. Open a browser and visit the following URL:
 
-        10.0.3.106:3000
+        local.timeoverflow.org:3000
 
 In https://github.com/coopdevs/timeoverflow/blob/master/db/seeds.rb you have log in credentials as Admin `admin@example.com` `1234test` or as a User `user@example.com` `1234test`
