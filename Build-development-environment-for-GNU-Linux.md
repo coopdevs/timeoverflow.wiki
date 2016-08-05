@@ -54,7 +54,7 @@ NOTE: If you have a debian based distribution is possible that in your `/etc/ssh
 ### Backend application setup (Ruby on Rails)
 1. Enter through SSH into the container and enter in timeoverflow directory:
 
-        > ssh ubuntu@10.0.3.106
+        > ssh ubuntu@local.timeoverflow.org
         > cd timeoverflow
 
 2. Enter the `backend` directory and install the application dependencies:
