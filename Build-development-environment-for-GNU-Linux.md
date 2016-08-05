@@ -67,7 +67,7 @@ NOTE: If you have a debian based distribution is possible that in your `/etc/ssh
 
 3. Run the application:
 
-        > bundle exec rails s --binding 10.0.3.106
+        > bundle exec rails s --binding local.timeoverflow.org
 
 4. Open a browser and visit the following URL:
 
