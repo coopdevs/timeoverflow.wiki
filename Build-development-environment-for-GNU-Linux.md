@@ -12,7 +12,7 @@
 
 4. From the provisioning directory (`timeoverflow-provisioning`) run:
 
-        > sudo lxc-create --name timeoverflow-dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
+        > sudo lxc-create --name timeoverflow-dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release wily
         > sudo lxc-start --name timeoverflow-dev -d
         > sudo lxc-ls --fancy
 
@@ -45,7 +45,7 @@
         > sudo apt-get install python2.7
 
 5. Exit the container using CTRL^D and run the Ansible playbook from the timeoverflow-provisioning directory. It will ask for the ubuntu sudo password:
-
+        > git submodule update --init --recursive
         > ansible-playbook development.yml -u ubuntu -K
 
 NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
