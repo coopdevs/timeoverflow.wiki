@@ -47,6 +47,8 @@
         > git submodule update --init --recursive
         > ansible-playbook development.yml -u ubuntu -i hosts --ask-sudo-pass --ask-vault-pass
 
+NOTE: You will prompted twice first for sudo password: `ubunutu` and after for vault password: `1234test`
+
 NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
 
 ### Backend application setup (Ruby on Rails)
