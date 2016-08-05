@@ -40,6 +40,8 @@
 
         > ssh ubuntu@10.0.3.106
 
+        > sudo lxc-attach -n timeoverflow-dev -- sudo apt install -y python2.7
+
 4. From inside the container install Ansible's dependency Python 2.7 (remember that the default ubuntu password is `ubuntu`):
 
         > sudo apt-get install python2.7
