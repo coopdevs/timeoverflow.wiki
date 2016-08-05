@@ -36,17 +36,11 @@
         [timeoverflow-dev]
         10.0.3.106
 
-3. Enter through SSH into the container:
-
-        > ssh ubuntu@10.0.3.106
+3. install Ansible's dependency Python 2.7 in the container:
 
         > sudo lxc-attach -n timeoverflow-dev -- sudo apt install -y python2.7
 
-4. From inside the container install Ansible's dependency Python 2.7 (remember that the default ubuntu password is `ubuntu`):
-
-        > sudo apt-get install python2.7
-
-5. Exit the container using CTRL^D and run the Ansible playbook from the timeoverflow-provisioning directory. It will ask for the ubuntu sudo password:
+4. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
         > git submodule update --init --recursive
         > ansible-playbook development.yml -u ubuntu -K
 
