@@ -45,7 +45,7 @@
 4. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
 
         > git submodule update --init --recursive
-        > ansible-playbook development.yml -u ubuntu -i hosts --ask-sudo-pass --ask-vault-pas
+        > ansible-playbook development.yml -u ubuntu -i hosts --ask-sudo-pass --ask-vault-pass
 
 NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
 
