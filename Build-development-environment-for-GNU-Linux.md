@@ -12,15 +12,15 @@
 
 4. From the provisioning directory (`timeoverflow-provisioning`) run:
 
-        > sudo lxc-create --name timeoverflow_dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
-        > sudo lxc-start --name timeoverflow_dev -d
+        > sudo lxc-create --name timeoverflow-dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty
+        > sudo lxc-start --name timeoverflow-dev -d
         > sudo lxc-ls --fancy
 
     The last command should show you the list of existing LXC containers in your machine, something like the following:
 
         NAME           STATE    IPV4        IPV6  GROUPS  AUTOSTART
         -----------------------------------------------------------
-        timeoverflow_dev  RUNNING  10.0.3.106  -     -       NO
+        timeoverflow-dev  RUNNING  10.0.3.106  -     -       NO
 
     Fix your network configuration if you don't get an IP address for your container.
 5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
