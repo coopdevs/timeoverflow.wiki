@@ -12,6 +12,7 @@
 
         > vagrant box add ubuntu/wily64
         > SET_UBUNTU_PASSWORD=1 vagrant up 
+Ctrl+D exit the virtual machine
 
 4. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
