@@ -15,7 +15,7 @@
 
 4. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
-        > ssh-copy-id ubuntu@localhost
+        > ssh-copy-id ubuntu@127.0.0.1 -p 2222
 
 When prompted for a password use the container `ubuntu` user default password, which is `ubuntu`.
 
