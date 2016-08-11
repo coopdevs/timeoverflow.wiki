@@ -8,24 +8,14 @@
         > git clone https://github.com/coopdevs/timeoverflow.git
         > git clone https://github.com/coopdevs/timeoverflow-provisioning.git
 
-3. From the provisioning directory (`timeoverflow-provisioning`) Modify the shared filesystem `lxc/config/ubuntu.timeoverflow.conf` file to reflect the actual path of #Shared directories. First directory is timeoverflow repo path and second directory is for the future container (be sure that first part of path "/var/lib/lxc" points to your lxc directory). For Ubuntu you shoud change too `lxc.network.link = lxcbr0`
+3. Create new box from the provisioning directory (`timeoverflow-provisioning`)
 
-4. From the provisioning directory (`timeoverflow-provisioning`) run:
+        > vagrant box add ubuntu/wily64
+        > vagrant up
 
-        > sudo lxc-create --name timeoverflow-dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release wily
-        > sudo lxc-start --name timeoverflow-dev -d
-        > sudo lxc-ls --fancy
-
-    The last command should show you the list of existing LXC containers in your machine, something like the following:
-
-        NAME           STATE    IPV4        IPV6  GROUPS  AUTOSTART
-        -----------------------------------------------------------
-        timeoverflow-dev  RUNNING  10.0.3.106  -     -       NO
-
-    Fix your network configuration if you don't get an IP address for your container.
 5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
-        > ssh-copy-id ubuntu@10.0.3.106
+        > ssh-copy-id ubuntu@10.0.8.8
    When prompted for a password use the container `ubuntu` user default password, which is `ubuntu`.
 
 ### Ansible setup
