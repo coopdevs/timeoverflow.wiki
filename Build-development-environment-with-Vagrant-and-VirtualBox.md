@@ -31,11 +31,11 @@ When prompted for a password use the container `ubuntu` user default password, w
         
 3. Edit hosts from the provisioning directory (`timeoverflow-provisioning`)
 
-  # /etc/hosts
-    ...
-    [timeoverflow-dev]
-    local.timeoverflow.org:2222
-    ...
+        #
+        ...
+        [timeoverflow-dev]
+        local.timeoverflow.org:2222
+        ...
 
 3. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
 
