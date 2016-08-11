@@ -13,38 +13,33 @@
         > vagrant box add ubuntu/wily64
         > vagrant up
 
-5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
+4. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
         > ssh-copy-id ubuntu@10.0.8.8
    When prompted for a password use the container `ubuntu` user default password, which is `ubuntu`.
 
 ### Ansible setup
-1. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu) >= 2.1 for your GNU/Linux distribution
+1. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx) >= 2.1
 2. Add the container IP to the list of host aliases:
 
         # /etc/hosts
         ...
-        10.0.3.106    local.timeoverflow.org
+        10.0.8.8    local.timeoverflow.org
         ...
         
 
-3. Install Ansible's dependency Python 2.7 in the container:
-
-        > sudo lxc-attach -n timeoverflow-dev -- sudo apt install -y python2.7
-
-4. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
+3. Run the Ansible playbook from the `timeoverflow-provisioning` directory. It will ask for the `ubuntu` sudo password:
 
         > git submodule update --init --recursive
         > ansible-playbook development.yml -u ubuntu -i hosts --ask-sudo-pass --ask-vault-pass
 
 NOTE: You will be prompted twice. First for sudo password: `ubunutu` and after for vault password: `1234test`
 
-NOTE: If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
-
 ### Backend application setup (Ruby on Rails)
-1. Enter through SSH into the container and enter in timeoverflow directory:
+1. Enter through SSH into the container, clone timeoverflow and enter in timeoverflow directory:
 
         > ssh ubuntu@local.timeoverflow.org
+        > git clone https://github.com/coopdevs/timeoverflow.git
         > cd timeoverflow
 
 2. Enter the `backend` directory and install the application dependencies:
@@ -57,7 +52,7 @@ NOTE: If you have a debian based distribution is possible that in your `/etc/ssh
 
 3. Run the application:
 
-        > bundle exec rails s --binding 10.0.3.106
+        > bundle exec rails s --binding 10.0.8.8
 
 4. Open a browser and visit the following URL:
 
