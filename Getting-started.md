@@ -9,4 +9,4 @@ To start contributing, install TimeOverflow development enviroment on your machi
 
 Discourse for discussion [community.coopdevs.org](http://community.coopdevs.org/)
 
-On Fridays you'll find us in IRC [irc.freenode.net Chanel #coopdevs](https://webchat.freenode.net/?channels=coopdevs)
+On Fridays you'll find us in Freenode IRC [#coopdevs](https://webchat.freenode.net/?channels=coopdevs)
