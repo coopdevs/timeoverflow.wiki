@@ -17,7 +17,7 @@
 
 NOTE: You will be prompted twice. First for sudo password: `ubunutu` and after for vault password: `1234test`
 
-## Backend application setup (Ruby on Rails)
+### Backend application setup (Ruby on Rails)
 1. Enter through SSH:
 
         > vagrant ssh
