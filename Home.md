@@ -1,3 +1,3 @@
-Echa un vistazo al [Readme](https://github.com/coopdevs/timeoverflow/blob/develop/README.md)
+First you can read [Readme](https://github.com/coopdevs/timeoverflow/blob/develop/README.md)
 
-Si quieres contribuir al desarrollo de TimeOverflow echa un vistazo a la guia [[Getting Started]]
+If you want to contribute to improve TimeOverflow check out [[Getting Started]]
