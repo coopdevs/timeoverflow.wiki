@@ -6,7 +6,7 @@
  
 ## Setup 
 
-1. [Git](https://help.ubuntu.com/lts/serverguide/git.html#git-installation) clone repos TimeOverflow and TimeOverflow Provisioning in your development directory:
+1. [Git](https://help.ubuntu.com/lts/serverguide/git.html#git-installation) clone repo TimeOverflow Provisioning in your development directory:
 
         > git clone https://github.com/coopdevs/timeoverflow-provisioning.git
 
