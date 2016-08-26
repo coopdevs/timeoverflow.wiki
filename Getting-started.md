@@ -6,3 +6,5 @@ To start contributing, install TimeOverflow development enviroment on your machi
 
 * [GNU/Linux](https://github.com/coopdevs/timeoverflow/wiki/Build-development-environment-with-LXC-for-GNU-Linux)
 * [Mac](https://github.com/coopdevs/timeoverflow/wiki/Build-development-environment-with-Vagrant-and-VirtualBox)
+
+On Fridays you'll find us in IRC irc.freenode.net Chanel #coopdevs
