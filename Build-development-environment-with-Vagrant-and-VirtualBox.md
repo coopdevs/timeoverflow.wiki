@@ -11,7 +11,7 @@
 3. Create new box from the provisioning directory (`timeoverflow-provisioning`) and start vagrant
         
         > vagrant box add ubuntu/wily64
-        > SET_UBUNTU_PASSWORD=1 vagrant up vagrant up 
+        > SET_UBUNTU_PASSWORD=1 vagrant up 
 
 4. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
 
