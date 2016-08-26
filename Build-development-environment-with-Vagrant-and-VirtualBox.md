@@ -1,21 +1,23 @@
-## Vagrant & VirtualBox
+## Install dependencies 
 
-1. Before diving into your first project, please [install the latest version of Vagrant](https://www.vagrantup.com/docs/installation/). And because we will be using [VirtualBox](https://www.virtualbox.org/) as our provider for the getting started guide, please install that as well. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx) >= 2.1
+1. Before diving into your first project, please [install the latest version of Vagrant](https://www.vagrantup.com/docs/installation/). 
+2. And because we will be using [VirtualBox](https://www.virtualbox.org/) as our provider for the getting started guide, please install that as well. 
+3. Install [Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx) >= 2.1
+ 
+## Setup 
 
+1. [Git](https://help.ubuntu.com/lts/serverguide/git.html#git-installation) clone repos TimeOverflow and TimeOverflow Provisioning in your development directory:
 
-2. [Git](https://help.ubuntu.com/lts/serverguide/git.html#git-installation) clone repos TimeOverflow and TimeOverflow Provisioning in your development directory:
-
-        > git clone https://github.com/coopdevs/timeoverflow.git
         > git clone https://github.com/coopdevs/timeoverflow-provisioning.git
 
-3. Create new box from the provisioning directory (`timeoverflow-provisioning`) and start vagrant
+2. Create new box from the provisioning directory (`timeoverflow-provisioning`) and start vagrant
         
         > vagrant box add ubuntu/wily64
         > SET_UBUNTU_PASSWORD=1 vagrant up 
 
 NOTE: You will be prompted twice. First for sudo password: `ubunutu` and after for vault password: `1234test`
 
-### Backend application setup (Ruby on Rails)
+## Backend application setup (Ruby on Rails)
 1. Enter through SSH:
 
         > vagrant ssh
