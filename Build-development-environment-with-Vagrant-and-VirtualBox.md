@@ -9,6 +9,8 @@
 1. [Git](https://help.ubuntu.com/lts/serverguide/git.html#git-installation) clone repo TimeOverflow Provisioning in your development directory:
 
         > git clone https://github.com/coopdevs/timeoverflow-provisioning.git
+        > cd timeoverflow-provisioning
+        > git submodule update --init --recursive
 
 2. Create new box from the provisioning directory (`timeoverflow-provisioning`) and start vagrant
         
