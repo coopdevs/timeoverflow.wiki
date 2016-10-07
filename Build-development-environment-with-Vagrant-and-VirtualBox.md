@@ -14,7 +14,6 @@
 
 2. Create new box from the provisioning directory (`timeoverflow-provisioning`) and start vagrant
         
-        > vagrant box add ubuntu/wily64
         > SET_UBUNTU_PASSWORD=1 vagrant up 
 
 NOTE: You will be prompted twice. First for sudo password: `ubunutu` and after for vault password: `1234test`
