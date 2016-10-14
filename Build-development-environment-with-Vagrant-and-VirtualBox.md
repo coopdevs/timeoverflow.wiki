@@ -16,7 +16,7 @@
         
         > SET_UBUNTU_PASSWORD=1 vagrant up 
 
-NOTE: You will be prompted twice. First for sudo password: `ubunutu` and after for vault password: `1234test`
+NOTE: You will be prompted twice. First for sudo password: **`ubuntu`** and after for vault password: **`1234test`**
 
 ### Backend application setup (Ruby on Rails)
 1. Enter through SSH:
