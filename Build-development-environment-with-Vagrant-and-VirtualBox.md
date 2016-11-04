@@ -41,4 +41,16 @@ NOTE: You will be prompted twice. First for sudo password: **`ubuntu`** and afte
 
         localhost:3000
 
-In https://github.com/coopdevs/timeoverflow/blob/develop/db/seeds.rb you have log in credentials as Admin `admin@timeoverflow.org` `1234test` or as a User `user@timeoverflow.org` `1234test`
+5. Log in as 
+    
+     * Admin: 
+         
+         username:`admin@timeoverflow.org`
+
+         password: `1234test`
+     
+     * User:
+       
+        username:`user@timeoverflow.org`
+
+        password`1234test`
