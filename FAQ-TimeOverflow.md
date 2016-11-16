@@ -1,8 +1,9 @@
 ## ¿Qué es Timeoverflow?
-https://github.com/coopdevs/timeoverflow
+TimeOverflow es un software de gestión de [Bancos de Tiempo](http://www.bdtonline.org/) desarrollado por [Coopdevs](http://coopdevs.org/).
+TimeOverflow facilita la puesta en común de ofertas/demandas en una comunidad, el intercambio de servicios y la contabilidad de horas. Además cuenta con un completo sistema de administración con informes y estadísticas de la actividad del Banco de Tiempo.
 
-## ¿Qué hay que hacer para comenzar a usarlo?
-Explicar los pasos que hay que seguir para que puedan implantar el software en su banco de tiempo y comenzar a utilizarlo
+## ¿Tienes un Banco de Tiempo o estás pensando en crear uno y quieres usar TimeOverflow?
+[Contacta con la ADBdT](http://adbdt.org/contacta/) para crear tu banco de tiempo en www.timeoverflow.org
 
 ## ¿Qué hay que hacer para reportar un bug?
 https://github.com/coopdevs/timeoverflow/blob/develop/CONTRIBUTING.md
