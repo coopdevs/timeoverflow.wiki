@@ -45,12 +45,10 @@ NOTE: You will be prompted twice. First for sudo password: **`ubuntu`** and afte
     
      * Admin: 
          
-         username:`admin@timeoverflow.org`
-
+         username: `admin@timeoverflow.org`
          password: `1234test`
      
      * User:
        
-        username:`user@timeoverflow.org`
-
-        password`1234test`
+        username: `user@timeoverflow.org`
+        password: `1234test`
