@@ -56,6 +56,7 @@ When prompted for a password use the container `ubuntu` user default password, w
 
 3. Install Ansible's dependency Python 2.7 in the container:
 
+        sudo lxc-attach -n timeoverflow-dev -- sudo apt update
         sudo lxc-attach -n timeoverflow-dev -- sudo apt install -y python2.7
 
 4. Edit Ansible config file 
