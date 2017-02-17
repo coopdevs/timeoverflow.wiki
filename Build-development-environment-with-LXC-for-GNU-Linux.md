@@ -82,7 +82,7 @@ NOTE: If you have a debian based distribution is possible that in your `/etc/ssh
         ssh ubuntu@local.timeoverflow.org
         cd timeoverflow
 
-2. Enter the `backend` directory and install the application dependencies:
+2. Enter the `timeoverflow` directory and install the application dependencies:
 
         bundle install --path vendor/bundle
 
