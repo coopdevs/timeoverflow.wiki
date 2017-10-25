@@ -17,7 +17,7 @@ For Ubuntu you shoud change this line to `lxc.network.link = lxcbr0`. However, f
 
 4. From the provisioning directory (`timeoverflow-provisioning`) run:
 
-        sudo lxc-create --name timeoverflow-dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release wily
+        sudo lxc-create --name timeoverflow-dev -f lxc/config/ubuntu.timeoverflow.conf -t /usr/share/lxc/templates/lxc-ubuntu
         sudo lxc-start --name timeoverflow-dev -d
         sudo lxc-ls --fancy
 
@@ -27,12 +27,11 @@ For Ubuntu you shoud change this line to `lxc.network.link = lxcbr0`. However, f
         -----------------------------------------------------------
         timeoverflow-dev  RUNNING  10.0.3.106  -     -       NO
 
-    Fix your network configuration if you don't get an IP address for your container. We have to wait a few seconds until ip appears. If it does not appear, we can delete the created lxc environment:
-      
-        sudo lxc-stop -n timeoverflow-dev
-        sudo lxc-destroy -n timeoverflow-dev
-
-     and re-create another one with the command "lx-create" used above.
+>NOTE: Fix your network configuration if you don't get an IP address for your container. We have to wait a few seconds until ip appears. If it does not appear, we can delete the created lxc environment:
+>       
+>         sudo lxc-stop -n timeoverflow-dev
+>         sudo lxc-destroy -n timeoverflow-dev
+>and re-create another one with the command "lx-create" used above.
 
 
 5. Copy your [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the default container user:
