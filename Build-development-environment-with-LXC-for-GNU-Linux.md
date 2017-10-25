@@ -27,6 +27,7 @@ For Ubuntu you shoud change this line to `lxc.network.link = lxcbr0`. However, f
         -----------------------------------------------------------
         timeoverflow-dev  RUNNING  10.0.3.106  -     -       NO
 
+**NOTE: use your container IP in the next commands when we use 10.0.3.106**
 >NOTE: Fix your network configuration if you don't get an IP address for your container. We have to wait a few seconds until ip appears. If it does not appear, we can delete the created lxc environment:
 >       
 >         sudo lxc-stop -n timeoverflow-dev
