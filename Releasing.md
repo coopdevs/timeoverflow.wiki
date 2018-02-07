@@ -1,0 +1,66 @@
+# Releasing
+
+## Preparing the release :memo:  
+
+1. Search for the pull requests merged into develop since the last release. You
+   can do so by using the `merged:>YYYY-MM-DD` and `is:closed` filters in the
+   pull requests search box. See
+   https://github.com/coopdevs/timeoverflow/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A%3E2018-01-30+is%3Aclosed+sort%3Aupdated-asc+
+   as an example.
+
+2. Open a pull request from develop to master. List the introduced pull requests
+   in its description: the ones that showed up in the search you did. Keep in
+   mind this has to be understandable for human beings! And also fun so please,
+   consider adding a funny Gif :joy:
+
+   You can take [this pull request](https://github.com/coopdevs/timeoverflow/pull/303) as a good example.
+
+3. [Draft a new release](https://github.com/coopdevs/timeoverflow/releases/new), from the releases section. Make sure
+   you select `master` as its target.
+ 
+   As for the version, we follow [semver](https://semver.org/#summary). Unless it's a hotfix,
+   increase the minor version. Increase the patch version otherwise.
+
+   Specify `Release <month> / <count>` where `count` is the release number in
+   the month. So, if there was a release in February and we're still in February
+   `count` would be 2.
+
+   Finally, you can copy and paste the description you added in the pull request
+   you opened in the step 2.
+
+   Now you can "Save draft".
+
+4. Once the pull request in the step 2 passed all checks and no one complained,
+   you can merge it.
+
+## Publishing the release :white_check_mark: 
+
+5. You can publish the release we drafted in the step 3. Again, make sure
+   it points to the `master` branch.
+
+6. Switch to the command line and update your local repo's `master` branch. With
+   the following commands:
+
+   ```shell
+   $ git checkout master
+   $ git pull
+   ```
+
+## Deploying to production :rocket: 
+
+7. Now is the time to do a backup. Yes, it is still manual :sweat:
+
+8. You are good to deploy to production. To do so run the following
+   command:
+
+   ```shell
+   $ bundle exec cap production deploy
+   ```
+
+9. There is one last step though. Until we don't fix it, the app server needs to
+   be restarted manually for the changes to be loaded. Run:
+
+   ```shell
+   $ ssh timeoverflow@www.timeoverflow.org
+   $ sudo systemctl restart timeoverflow
+   ```
