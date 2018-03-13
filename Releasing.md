@@ -67,5 +67,5 @@
 
 ## Letting the :earth_asia: know
 
-Tweet from TimeOverflow's account announcing the version that just got deployed and take the chance to thank the contributors that made it possible. Don't forget to do the same in community.coopdevs.org
+Tweet from TimeOverflow's account announcing the version that just got deployed and take the chance to thank the contributors that made it possible. Don't forget to do the same in community.coopdevs.org.
 
