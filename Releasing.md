@@ -64,3 +64,8 @@
    $ ssh timeoverflow@www.timeoverflow.org
    $ sudo systemctl restart timeoverflow
    ```
+
+## Letting the :earth_asia: know
+
+Tweet from TimeOverflow's account announcing the version that just got deployed and take the chance to thank the contributors that made it possible.
+
