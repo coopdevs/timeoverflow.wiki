@@ -17,10 +17,6 @@
    As for the version, we follow [semver](https://semver.org/#summary). Unless it's a hotfix,
    increase the minor version. Increase the patch version otherwise.
 
-   Specify `Release <month> / <count>` where `count` is the release number in
-   the month. So, if there was a release in February and we're still in February
-   `count` would be 2.
-
    Finally, you can copy and paste the description you added in the pull request
    you opened in the step 2.
 
