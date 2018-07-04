@@ -3,10 +3,13 @@ Whenever we make changes in the repository that need to display text we add or e
 When we have changes merged in develop branch: 
 
 `git checkout develop`
+
 `git pull`
+
 `git checkout -b "translations/20180704"`
 
 in our local machine execute
+
 `bundle exec localeapp push config/locales/en.yml`
 
 This will send all news locales (english) to localeapp.com
