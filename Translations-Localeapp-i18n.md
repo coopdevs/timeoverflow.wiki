@@ -28,4 +28,4 @@ When translations are completed:
 
 `git push`
 
-And Pull Request :wink: 
+## And Pull Request :wink: 
