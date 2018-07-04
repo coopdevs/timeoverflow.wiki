@@ -20,7 +20,7 @@ When translations are completed:
 
 `bundle exec localeapp pull`
 
-**Add to commit only languages that are in ```config/application.rb``` ```config.i18n.available_locales``` except ```en.yml```**, other languages are in localeapp.com because some people have shown interest in making translations into these languages but are not ready to production.
+**Add to commit only languages that are in ```config/application.rb``` (```config.i18n.available_locales```) except ```en.yml```**, other languages are in localeapp.com because some people have shown interest in making translations into these languages but are not ready to production.
 
 `git add config/locales/ca.yml config/locales/es.yml config/locales/eu.yml config/locales/pt-BR.yml`
 
