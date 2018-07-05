@@ -1,31 +1,28 @@
 Whenever we make changes in the repository that need to display text we add or edit new locales in [config/locales/en.yml](https://github.com/coopdevs/timeoverflow/blob/develop/config/locales/en.yml). Other languages will be updated through https://www.localeapp.com/projects/10031.
 
-When we have changes merged in develop branch: 
+### Send news copies (english) to localeapp.com
+When changes in `en.yml` are merged in `develop` branch, run the following comands in your local machine: 
 
-`git checkout develop`
+1. `git checkout develop`
 
-`git pull`
+2. `git pull`
 
-`git checkout -b "translations/20180704"`
+3. `git checkout -b 'translations/20180704'`
 
-in our local machine execute
+4. `bundle exec localeapp push config/locales/en.yml`
 
-`bundle exec localeapp push config/locales/en.yml`
+Now english copies are in https://www.localeapp.com/projects/10031, ready to get translated.
 
-This will send all news locales (english) to localeapp.com
+### Download and commit new translations 
 
-Now english translations are in [https://www.localeapp.com/projects/10031](https://www.localeapp.com/projects/10031) ready for translations
+1. `bundle exec localeapp pull`
 
-When translations are completed: 
+2. Add to commit only languages that are in [config/application.rb](https://github.com/coopdevs/timeoverflow/blob/develop/config/application.rb#L23), except `en.yml`. Other languages are in localeapp.com because some people have shown interest in making translations into these languages but they are not ready to production.
 
-`bundle exec localeapp pull`
+    `git add config/locales/ca.yml config/locales/es.yml config/locales/eu.yml config/locales/pt-BR.yml`
 
-**Add to commit only languages that are in ```config/application.rb``` (```config.i18n.available_locales```) except ```en.yml```**, other languages are in localeapp.com because some people have shown interest in making translations into these languages but are not ready to production.
+3. `git commit -m "New translations"`
 
-`git add config/locales/ca.yml config/locales/es.yml config/locales/eu.yml config/locales/pt-BR.yml`
+4. `git push`
 
-`git commit -m "New translations"`
-
-`git push`
-
-## And Pull Request :wink: 
+5. Create a Pull Request
