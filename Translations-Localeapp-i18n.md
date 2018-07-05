@@ -7,21 +7,21 @@ When changes in `en.yml` are merged in `develop` branch, run the following coman
 
 2. `git pull`
 
-3. `git checkout -b 'translations/20180704'`
-
-4. `bundle exec localeapp push config/locales/en.yml`
+3. `bundle exec localeapp push config/locales/en.yml`
 
 Now english copies are in https://www.localeapp.com/projects/10031, ready to get translated.
 
 ### Download and commit new translations 
 
-1. `bundle exec localeapp pull`
+1. `git checkout -b 'translations/20180704'` (Use the current date as branch name)
 
-2. Add to commit only languages that are in [config/application.rb](https://github.com/coopdevs/timeoverflow/blob/develop/config/application.rb#L23), except `en.yml`. Other languages are in localeapp.com because some people have shown interest in making translations into these languages but they are not ready to production.
+2. `bundle exec localeapp pull`
+
+3. Add to commit only languages that are in [config/application.rb](https://github.com/coopdevs/timeoverflow/blob/develop/config/application.rb#L23), except `en.yml`. Other languages are in localeapp.com because some people have shown interest in making translations into these languages but they are not ready to production.
 
     `git add config/locales/ca.yml config/locales/es.yml config/locales/eu.yml config/locales/pt-BR.yml`
 
-3. `git commit -m "New translations"`
+3. `git commit -m 'New translations'`
 
 4. `git push`
 
