@@ -1,4 +1,4 @@
-Whenever we make changes in the repository that need to display text we add or edit new locales in config/locales/en.yml the other languages are translated through [https://www.localeapp.com/projects/10031](https://www.localeapp.com/projects/10031) 
+Whenever we make changes in the repository that need to display text we add or edit new locales in [config/locales/en.yml](https://github.com/coopdevs/timeoverflow/blob/develop/config/locales/en.yml). Other languages will be updated through https://www.localeapp.com/projects/10031.
 
 When we have changes merged in develop branch: 
 
