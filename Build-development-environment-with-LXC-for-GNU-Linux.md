@@ -17,9 +17,9 @@ The following steps will:
         git clone https://github.com/coopdevs/timeoverflow.git
         git clone https://github.com/coopdevs/timeoverflow-provisioning.git
 
-3. From the provisioning directory (`timeoverflow-provisioning`) run:
+3. Using this [`devenv`](https://github.com/coopdevs/devenv) tool, create the container runing `devenv` inside the provisioning directory (`timeoverflow-provisioning`):
 
-        ./script/create_container.sh
+        devenv
 
 ### STEP 2: Install dependencies
 [Ansible](https://www.ansible.com/) is the simplest way to automate apps and IT infrastructure. Application Deployment + Configuration Management + Continuous Delivery.
