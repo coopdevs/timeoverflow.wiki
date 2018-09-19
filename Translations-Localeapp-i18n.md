@@ -26,3 +26,8 @@ Now english copies are in https://www.localeapp.com/projects/10031, ready to get
 4. `git push`
 
 5. Create a Pull Request
+
+## Warning :warning: 
+
+If you delete keys in en.yml you must delete it with:
+`localeapp rm <key>`
