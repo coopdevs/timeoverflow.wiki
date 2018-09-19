@@ -29,5 +29,6 @@ Now english copies are in https://www.localeapp.com/projects/10031, ready to get
 
 ## Warning :warning: 
 
-If you delete keys in en.yml you must delete it with:
-`localeapp rm <key>`
+If you delete keys in en.yml you must delete it in localeapp with:
+
+`bundle exec localeapp rm <key>`
