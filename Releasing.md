@@ -2,7 +2,7 @@
 
 ## Preparing the release :memo:  
 
-1. Identify all pull requests that got merged into develop since the last release. You can look at the [date of the last release](https://github.com/coopdevs/timeoverflow/releases) and use it to [filter pull requests](https://github.com/coopdevs/timeoverflow/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A%3E2018-02-08) putting the date into the filter box like this: `is:pr merged:>=2018-02-09`.
+1. Identify all pull requests that got merged into develop since the last release. You can look at the [date of the last release](https://github.com/coopdevs/timeoverflow/releases) and use it to [filter pull requests](https://github.com/coopdevs/timeoverflow/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A%3E2018-09-04T16%3A41%3A00%2B02%3A00+sort%3Aupdated-desc+) putting the date into the filter box like this: `is:pr merged:>2018-09-04T16:41:00+02:00`.
 
 2. Open a pull request from develop to master. List the introduced pull requests
    in its description: the ones that showed up in the search you did. Keep in
