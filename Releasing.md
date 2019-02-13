@@ -55,6 +55,7 @@
    ```shell
    $ ssh timeoverflow@www.timeoverflow.org
    $ sudo systemctl restart timeoverflow
+   $ sudo systemctl restart sidekiq
    ```
 
 ## Letting the :earth_asia: know
