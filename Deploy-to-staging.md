@@ -8,30 +8,30 @@
 
    ```shell
    $ ssh timeoverflow@local.timeoverflow.org -A
-   timeoverflow:/opt/timeoverflow$ cd /opt/timeoverflow
+   timeoverflow:/var/www/timeoverflow$ cd /var/www/timeoverflow
    ```
 
 3. Check out the git branch you want to test
 
    ```shell
-   timeoverflow:/opt/timeoverflow$ git checkout feature/branch-to-test
+   timeoverflow:/var/www/timeoverflow$ git checkout feature/branch-to-test
    ```
 
 4. Deploy to staging
 
    ```shell
-   timeoverflow:/opt/timeoverflow$ bundle exec cap staging deploy
+   timeoverflow:/var/www/timeoverflow$ bundle exec cap staging deploy
    ```
 
 5. Access the staging server via SSH
 
    ```shell
-   timeoverflow:/opt/timeoverflow$ ssh timeoverflow@staging.timeoverflow.org
+   timeoverflow:/var/www/timeoverflow$ ssh timeoverflow@staging.timeoverflow.org
    ```
 
 6. Restart Timeoverflow and Sidekiq
 
    ```shell
-   timeoverflow:/opt/timeoverflow$ sudo systemctl restart timeoverflow
-   timeoverflow:/opt/timeoverflow$ sudo systemctl restart sidekiq
+   timeoverflow:/var/www/timeoverflow$ sudo systemctl restart timeoverflow
+   timeoverflow:/var/www/timeoverflow$ sudo systemctl restart sidekiq
    ```
