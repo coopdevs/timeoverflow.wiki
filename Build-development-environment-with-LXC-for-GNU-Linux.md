@@ -26,11 +26,15 @@ The following steps will:
 
 1. [Install Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu) >= 2.4 for your GNU/Linux distribution
 
-2. Run the `sys_admins.yml` Ansible playbook form the `timeoverflow-provisioning` directory.
+2. Enter `timeoverflow-provisioning` directory and install Ansible dependencies:
+
+        ansible-galaxy install -r requirements.yml
+
+3. Run the `sys_admins.yml` Ansible playbook form the `timeoverflow-provisioning` directory.
 
         ansible-playbook playbooks/sys_admins.yml --limit=dev -u root
 
-3. Run the `provision.yml` Ansible playbook from the `timeoverflow-provisioning` directory.
+4. Run the `provision.yml` Ansible playbook from the `timeoverflow-provisioning` directory.
 
         ansible-playbook playbooks/provision.yml --limit=dev
 
