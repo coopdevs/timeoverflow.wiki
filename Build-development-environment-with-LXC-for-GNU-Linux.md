@@ -34,8 +34,6 @@ The following steps will:
 
         ansible-playbook playbooks/provision.yml --limit=dev
 
-NOTE: You will be prompted for vault password: `1234test`
-
 ### STEP 3: Backend application setup (Ruby on Rails)
 1. Enter through SSH into the container and enter in timeoverflow directory:
 
