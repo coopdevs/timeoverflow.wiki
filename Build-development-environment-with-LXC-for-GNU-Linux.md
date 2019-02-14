@@ -42,7 +42,7 @@ The following steps will:
 1. Enter through SSH into the container and enter in timeoverflow directory:
 
         ssh timeoverflow@local.timeoverflow.org
-        cd /opt/timeoverflow
+        cd /var/www/timeoverflow
 
 2. Install the application dependencies:
 
