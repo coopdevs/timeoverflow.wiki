@@ -52,7 +52,7 @@ NOTE: You will be prompted for vault password: `1234test`
 
 3. Run the application:
 
-        bundle exec rails s --binding 10.0.3.106
+        bundle exec rails s --binding 0.0.0.0
 
 4. Open a browser and visit the following URL:
 
