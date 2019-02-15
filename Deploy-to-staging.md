@@ -8,7 +8,7 @@
 
    ```shell
    $ ssh timeoverflow@local.timeoverflow.org -A
-   timeoverflow:/var/www/timeoverflow$ cd /var/www/timeoverflow
+   timeoverflow:~$ cd /var/www/timeoverflow
    ```
 
 3. Check out the git branch you want to test
