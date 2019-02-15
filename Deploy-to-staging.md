@@ -7,6 +7,7 @@
 2. Access your development environment
 
    ```shell
+   $ ssh-add
    $ ssh timeoverflow@local.timeoverflow.org -A
    timeoverflow:~$ cd /var/www/timeoverflow
    ```
