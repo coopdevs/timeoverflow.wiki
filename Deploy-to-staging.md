@@ -33,6 +33,6 @@
 6. Restart Timeoverflow and Sidekiq
 
    ```shell
-   timeoverflow:/var/www/timeoverflow$ sudo systemctl restart timeoverflow
-   timeoverflow:/var/www/timeoverflow$ sudo systemctl restart sidekiq
+   $ sudo systemctl restart timeoverflow
+   $ sudo systemctl restart sidekiq
    ```
