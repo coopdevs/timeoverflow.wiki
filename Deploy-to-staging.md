@@ -12,10 +12,11 @@
    timeoverflow:~$ cd /var/www/timeoverflow
    ```
 
-3. Check out the git branch you want to test
+3. Check out the git branch you want to test and install the application dependencies:
 
    ```shell
    timeoverflow:/var/www/timeoverflow$ git checkout feature/branch-to-test
+   timeoverflow:/var/www/timeoverflow$ bundle install --path vendor/bundle
    ```
 
 4. Deploy to staging
