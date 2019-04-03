@@ -19,7 +19,7 @@ Now english copies are in https://www.localeapp.com/projects/10031, ready to get
 
 3. Add to commit only languages that are in [config/application.rb](https://github.com/coopdevs/timeoverflow/blob/develop/config/application.rb#L23), except `en.yml`. Other languages are in localeapp.com because some people have shown interest in making translations into these languages but they are not ready to production.
 
-    `git add config/locales/ca.yml config/locales/es.yml config/locales/eu.yml config/locales/pt-BR.yml`
+    `git add config/locales/ca.yml config/locales/es.yml config/locales/eu.yml config/locales/pt-BR.yml config/locales/gl.yml`
 
 3. `git commit -m 'New translations'`
 
