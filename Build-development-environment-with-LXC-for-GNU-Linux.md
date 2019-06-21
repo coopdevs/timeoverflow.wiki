@@ -51,7 +51,7 @@ The following steps will:
 3. Restart Redis with your system user and reenter to container with timeoverflow user
 
        1. exit
-       2. ssh yor-system-user@local.timeoverflow.org
+       2. ssh your-system-user@local.timeoverflow.org
        3. sudo systemctl restart redis_6379
        4. ssh timeoverflow@local.timeoverflow.org
 
