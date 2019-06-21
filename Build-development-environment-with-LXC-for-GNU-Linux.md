@@ -50,7 +50,7 @@ The following steps will:
 
 3. Setup database
       
-        bundle exec rake db:setup
+        bundle exec rake db:setup db:seed
 
 3. Run the application:
 
