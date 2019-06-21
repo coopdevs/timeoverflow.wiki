@@ -48,19 +48,27 @@ The following steps will:
 
         bundle install --path vendor/bundle
 
-3. Setup database
+3. Restart Redis with your system user and reenter to container with timeoverflow user
+
+       1. exit
+       2. ssh yor-system-user@local.timeoverflow.org
+       3. sudo systemctl restart redis_6379
+       4. ssh timeoverflow@local.timeoverflow.org
+
+
+4. Setup database
       
         bundle exec rake db:setup db:seed
 
-3. Run the application:
+5. Run the application:
 
         bundle exec rails s --binding 0.0.0.0
 
-4. Open a browser and visit the following URL:
+6. Open a browser and visit the following URL:
 
         local.timeoverflow.org:3000
 
-5. Log in as 
+7. Log in as 
     
      * Admin: 
          
