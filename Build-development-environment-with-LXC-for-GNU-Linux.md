@@ -59,6 +59,7 @@ The following steps will:
 
 4. Setup database
       
+        cd /var/www/timeoverflow
         bundle exec rake db:setup db:seed
 
 5. Run the application:
