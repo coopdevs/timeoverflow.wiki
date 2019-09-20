@@ -52,7 +52,7 @@ The following steps will:
 
        1. exit
        2. ssh your-system-user@local.timeoverflow.org
-       3. sudo systemctl restart redis_6379
+       3. sudo systemctl restart redis-server
        4. ssh timeoverflow@local.timeoverflow.org
 
 
