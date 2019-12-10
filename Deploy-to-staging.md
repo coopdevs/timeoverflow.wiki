@@ -8,7 +8,7 @@
 
    ```shell
    $ ssh-add
-   $ ssh timeoverflow@local.timeoverflow.org -A
+   $ ssh timeoverflow@timeoverflow.local -A
    timeoverflow:~$ cd /var/www/timeoverflow
    ```
 
