@@ -6,7 +6,7 @@ The following steps will:
  - Create an LXC container named `timeoverflow`
  - Create the users `timeoverflow` and another with the same name of your system user
  - Copy your public [SSH key](https://help.ubuntu.com/community/SSH/OpenSSH/Keys#Generating_RSA_Keys) into the recently created users
- - Add the container IP to the list of host aliases for `local.timeoverflow.org`
+ - Add the container IP to the list of host aliases for `timeoverflow.local`
 
 1. Install [LXC](https://linuxcontainers.org/lxc/introduction/) tools for your GNU/Linux distribution and setup network configuration. For [Ubuntu](https://help.ubuntu.com/lts/serverguide/lxc.html), LXC version >= 2 is recommended:
 
@@ -41,7 +41,7 @@ The following steps will:
 ### STEP 3: Backend application setup (Ruby on Rails)
 1. Enter through SSH into the container and enter in timeoverflow directory:
 
-        ssh timeoverflow@local.timeoverflow.org
+        ssh timeoverflow@timeoverflow.local
         cd /var/www/timeoverflow
 
 2. Install the application dependencies:
@@ -51,10 +51,10 @@ The following steps will:
 3. Restart Redis with your system user and reenter to container with timeoverflow user
 
        1. exit
-       2. ssh your-system-user@local.timeoverflow.org
+       2. ssh your-system-user@timeoverflow.local
        3. sudo systemctl restart redis-server
        4. exit
-       5. ssh timeoverflow@local.timeoverflow.org
+       5. ssh timeoverflow@timeoverflow.local
 
 
 4. Setup database
@@ -68,7 +68,7 @@ The following steps will:
 
 6. Open a browser and visit the following URL:
 
-        local.timeoverflow.org:3000
+        timeoverflow.local:3000
 
 7. Log in as 
     
