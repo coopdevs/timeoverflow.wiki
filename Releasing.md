@@ -49,15 +49,6 @@
    $ bundle exec cap production deploy
    ```
 
-9. There is one last step though. Until we don't fix it, the app server needs to
-   be restarted manually for the changes to be loaded. Run:
-
-   ```shell
-   $ ssh timeoverflow@www.timeoverflow.org
-   $ sudo systemctl restart timeoverflow
-   $ sudo systemctl restart sidekiq
-   ```
-
 ## Letting the :earth_asia: know
 
 Tweet [from TimeOverflow's account](https://twitter.com/timeoverflow) announcing the version that just got deployed and take the chance to thank the contributors that made it possible. Don't forget to do the same in [community.coopdevs.org](http://community.coopdevs.org/).
