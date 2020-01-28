@@ -82,13 +82,13 @@ The following steps will:
         username:`user@timeoverflow.org`
         password`1234test`
 
-### Next times: Lunch application
+### Next times: launch application
 
-Next times, after reboot your computer lxc container will be stopped, you should exectute: 
+Next times, after reboot your computer lxc container will be stopped, you should execute: 
 
 `sudo lxc-start timeoverflow`
 
-And the appplication will be up at timeoverflow.local:3000
+And the application will be up at timeoverflow.local:3000
 
 ### Troubleshooting
 If you have a debian based distribution is possible that in your `/etc/ssh/ssh_config` you will find the following configuration: `SendEnv LANG LC_*`. You must comment out this line.
