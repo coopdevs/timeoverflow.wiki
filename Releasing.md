@@ -9,7 +9,7 @@
    mind this has to be understandable for human beings! And also fun so please,
    consider adding a funny Gif :joy:
 
-   You can take [this pull request](https://github.com/coopdevs/timeoverflow/pull/303) as a good example.
+   You can take [this pull request](https://github.com/coopdevs/timeoverflow/pull/537) as a good example.
 
 3. [Draft a new release](https://github.com/coopdevs/timeoverflow/releases/new), from the releases section. Make sure
    you select `master` as its target.
