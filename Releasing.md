@@ -39,8 +39,7 @@ latest=$(git tag --sort="v:refname" | tail -1); git log "$latest.." --merges --o
 
 ## Publishing the release :white_check_mark: 
 
-5. You can publish the release we drafted in the step 3. **First, make sure**
-   **it points to the exact `master` branch's merge commit from the pull request you just merged.**
+5. You can publish the release we drafted in the step 3. **First, make sure you update it to point to the exact `master` branch's merge commit from the pull request you just merged.**
 
 6. Switch to the command line and update your local repo's `master` branch. With
    the following commands:
