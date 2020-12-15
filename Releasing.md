@@ -34,13 +34,13 @@ latest=$(git tag --sort="v:refname" | tail -1); git log "$latest.." --merges --o
 
    Now you can "Save draft".
 
-4. Once the pull request in the step 2 passed all checks and no one complained,
+4. Once the pull request in the step 2 passed all checks and no one complained, 
    you can merge it.
 
 ## Publishing the release :white_check_mark: 
 
-5. You can publish the release we drafted in the step 3. Again, make sure
-   it points to the `master` branch.
+5. You can publish the release we drafted in the step 3. **First, make sure**
+   **it points to the exact `master` branch's merge commit from the pull request you just merged.**
 
 6. Switch to the command line and update your local repo's `master` branch. With
    the following commands:
