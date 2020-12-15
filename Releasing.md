@@ -9,6 +9,10 @@ You can look at the [date of the last release](https://github.com/coopdevs/timeo
 Alternatively, and without any manual and error-prone steps, you can run the following command to list the pull request URLs:
 
 ```sh
+git checkout master
+git fetch --tags
+git checkout develop
+git pull develop
 latest=$(git tag --sort="v:refname" | tail -1); git log "$latest.." --merges --oneline | grep -oP "Merge pull request #\K[0-9]+(?= from)" | while read n; do echo https://github.com/coopdevs/timeoverflow/pull/$n; done
 ```
 
