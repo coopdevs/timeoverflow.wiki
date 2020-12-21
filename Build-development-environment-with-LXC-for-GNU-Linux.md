@@ -24,7 +24,21 @@ The following steps will:
 ### STEP 2: Install dependencies
 [Ansible](https://www.ansible.com/) is the simplest way to automate apps and IT infrastructure. Application Deployment + Configuration Management + Continuous Delivery.
 
-1. [Install Ansible](http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-apt-ubuntu) >= 2.4 for your GNU/Linux distribution
+
+1. Requirements
+
+  We need python >=3.5
+
+  ```
+  $ apt update
+  $ apt install python3-pip
+  ```
+  
+  Install requeriments (mainly ansible)
+
+  ```
+  $ pip install -r requirements.txt
+  ```
 
 2. Enter `timeoverflow-provisioning` directory and install Ansible dependencies:
 
