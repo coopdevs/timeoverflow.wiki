@@ -53,11 +53,9 @@ Pro tip: the smaller the release, the easier it gets to collect the changes and 
    $ git pull
    ```
 
-## Deploying to production :rocket: 
+## Deploying to production :rocket:
 
-7. Now is the time to do a backup. Yes, it is still manual :sweat:
-
-8. You are good to deploy to production. To do so run the following
+7. You are good to deploy to production. To do so run the following
    command:
 
    ```shell
