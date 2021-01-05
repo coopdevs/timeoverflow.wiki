@@ -47,6 +47,7 @@ latest=$(git tag --sort="v:refname" | tail -1); git log "$latest.." --merges --o
 
    ```shell
    $ git checkout master
+   $ git fetch --tags
    $ git pull
    ```
 
