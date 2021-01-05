@@ -15,6 +15,7 @@ git checkout develop
 git pull develop
 latest=$(git tag --sort="v:refname" | tail -1); git log "$latest.." --merges --oneline | grep -oP "Merge pull request #\K[0-9]+(?= from)" | while read n; do echo https://github.com/coopdevs/timeoverflow/pull/$n; done
 ```
+:warning: These commands may not include dependabot's PRs like https://github.com/coopdevs/timeoverflow/pull/574. We'll need to investigate this further. In the meantime, you can check them manually.
 
 2. Open a pull request from `develop` to `master`. List the introduced pull requests
    in its description: the ones that showed up in the search you did in the previous step. Keep in
