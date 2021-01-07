@@ -55,8 +55,7 @@ Pro tip: the smaller the release, the easier it gets to collect the changes and 
 
 ## Deploying to production :rocket:
 
-7. You are good to deploy to production. To do so run the following
-   command:
+7. You are good to deploy to production. Similar to [[Deploy to staging]] but with the command:
 
    ```shell
    $ bundle exec cap production deploy
