@@ -26,7 +26,7 @@ Pro tip: the smaller the release, the easier it gets to collect the changes and 
 
    You can take [this pull request](https://github.com/coopdevs/timeoverflow/pull/537) as a good example.
 
-3. [Draft a new release](https://github.com/coopdevs/timeoverflow/releases/new), from the releases section. Make sure
+3. [Draft a new release](https://github.com/coopdevs/timeoverflow/releases/new), from the releases section. :warning::warning: Make sure
    you select `master` as its target.
  
    As for the version, we follow [semver](https://semver.org/#summary). Unless it's a hotfix,
