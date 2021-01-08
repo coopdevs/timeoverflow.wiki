@@ -30,10 +30,3 @@
    ```shell
    timeoverflow:/var/www/timeoverflow$ ssh timeoverflow@staging.timeoverflow.org
    ```
-
-6. Restart Timeoverflow and Sidekiq
-
-   ```shell
-   $ sudo systemctl restart timeoverflow
-   $ sudo systemctl restart sidekiq
-   ```
