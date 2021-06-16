@@ -1,4 +1,4 @@
-# Welcome to TimeOverflow
+## Welcome to TimeOverflow 🎉 
 
 First you can read our [Readme](https://github.com/coopdevs/timeoverflow/blob/develop/README.md).
 
