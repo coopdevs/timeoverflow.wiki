@@ -1,5 +1,3 @@
-# Releasing
-
 ## Preparing the release :memo:  
 
 1. Identify all pull requests that got merged into develop since the last release.
