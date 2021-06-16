@@ -1,4 +1,4 @@
-#Getting Started Guide
+# Getting Started Guide
 
 Welcome to the TimeOverflow Open Source application development team!
 
