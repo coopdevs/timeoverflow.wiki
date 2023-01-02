@@ -1,5 +1,9 @@
 Whenever we make changes in the repository that need to display text we add or edit new locales in [config/locales/en.yml](https://github.com/coopdevs/timeoverflow/blob/develop/config/locales/en.yml). Other languages will be updated through https://www.localeapp.com/projects/10031.
 
+### Install locale app
+
+https://github.com/Locale/localeapp/wiki/Install-the-Locale-Ruby-Gem
+
 ### Send news copies (english) to localeapp.com
 When changes in `en.yml` are merged in `develop` branch, run the following comands in your local machine: 
 
