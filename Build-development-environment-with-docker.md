@@ -6,7 +6,8 @@
 
 I use this guide for Manjaro Linux, look for you OS 
 - https://linuxconfig.org/manjaro-linux-docker-installation
-And for docker compose (Manjaro Linux)
+
+And for docker-compose (Manjaro Linux)
 > pamac install docker-compose
 
 ## Edit your Docker Compose file docker-compose.yml (on the root directory of timeoverflow repository)
