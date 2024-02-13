@@ -1,6 +1,6 @@
 ## Clone repository, on your development directory
 
->  git clone git@github.com:coopdevs/timeoverflow.git   
+`git clone git@github.com:coopdevs/timeoverflow.git`
 
 ## Install docker and docker-compose
 
