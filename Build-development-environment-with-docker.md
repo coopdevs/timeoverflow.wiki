@@ -4,7 +4,7 @@
 
 ## Install docker and docker-compose
 
-I use this guide for Manjaro Linux, look for you OS 
+I used this guide for Manjaro Linux, look for other guides for your OS 
 - https://linuxconfig.org/manjaro-linux-docker-installation
 
 And for docker-compose (Manjaro Linux)
