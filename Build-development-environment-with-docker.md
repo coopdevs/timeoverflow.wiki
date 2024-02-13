@@ -22,7 +22,7 @@ services:
       - ./entrypoint.sh:/app/entrypoint.sh
       - ./db/seeds.rb:/app/db/seeds.rb
       - ./storage:/app/storage
-      **- .:/app:/home/sergi/dev/timeoverflow/**
+      - .:/app:/yourpath/dev/timeoverflow/
     environment:
       - DATABASE_URL=postgres://postgres:timeoverflow@db/timeoverflow
       - SECRET_KEY_BASE=d2a645fb46fbd3d4380fb22230ddea4062570eb00853ca5dfe97f8bb1cbff1ad6891c573a4b4b06beb2d0baf59afc9e00794314490a644fc5808ad6cbc3a6379
@@ -30,6 +30,12 @@ services:
       - RAILS_LOG_LEVEL=debug
       - REDIS_URL=redis://redis:6379/0
       - ADMINS=admin@timeoverflow.org
-      **- RAILS_ENV=development**
+      - RAILS_ENV=development
 
 ```
+
+## Run docker from  directory of timeoverflow repository
+> docker compose up
+
+## Open app on your browser
+> http://localhost:3000/
