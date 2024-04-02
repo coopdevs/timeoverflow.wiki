@@ -38,7 +38,9 @@ services:
 
 ## Run docker from  directory of timeoverflow repository
 `docker compose up`
+
 Sometimes is needed with build (full docker rebuild)
+
 `docker compose up --build`
 
 ## Open app on your browser
