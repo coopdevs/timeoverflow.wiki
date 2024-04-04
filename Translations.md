@@ -31,7 +31,7 @@ Now english copies are in https://www.localeapp.com/projects/10031, ready to get
 
 5. Create a Pull Request
 
-## Warning :warning: 
+## Warning ⚠️ 
 
 If you delete keys in en.yml you must delete it in localeapp with:
 
