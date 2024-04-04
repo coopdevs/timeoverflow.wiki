@@ -1,6 +1,6 @@
 ## Welcome to TimeOverflow 🎉 
 
-First you can read our [Readme](https://github.com/coopdevs/timeoverflow/blob/develop/README.md).
+First you can read our 👀 [README](https://github.com/coopdevs/timeoverflow/blob/develop/README.md).
 
-If you want to contribute to improve TimeOverflow check out the [[Getting Started]] guide.
+To start contributing, install TimeOverflow development environment [on your machine](https://github.com/coopdevs/timeoverflow/wiki/Build-development-environment-with-docker).
 
