@@ -6,7 +6,7 @@ We are using https://caprover.com to deploy the app. You can enter our CapRover 
 - **Staging:** via CapRover CLI or via CapRover UI
 - **Production:** each push to `master` branch is deployed automatically
 
-## Prodcution Release
+## Production Release 🚀
 
 > **NOTE** ℹ️ The smaller the release, the easier it gets to collect the changes and the lower the risk it may introduce.
 
@@ -34,4 +34,4 @@ We are using https://caprover.com to deploy the app. You can enter our CapRover 
 4. You can publish the release we drafted in the previous steps. **First, make sure you update it to point to the exact `master` branch's 
    merge commit from the pull request you just merged.**
 
-That's all! Let the 🌏 know! You can for example tweet [from TimeOverflow's account](https://twitter.com/timeoverflow) announcing the version that just got deployed and take the chance to thank the contributors that made it possible.
+That's all! Let the 🌏 know! You can for example tweet [from TimeOverflow's account](https://twitter.com/timeoverflow) announcing the version that just got deployed and take the chance to thank the contributors that made it possible.🚀
