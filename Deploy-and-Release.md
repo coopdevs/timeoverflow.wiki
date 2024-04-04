@@ -2,11 +2,11 @@
 
 We are using https://caprover.com to deploy the app. You can enter our CapRover instance in https://captain.deploy.timeoverflow.org/ to manage some things like: ENV vars, deployments, check the logs, ...
 
-## Deployment strategy
+## Strategy
 - **Staging:** via CapRover CLI or via CapRover UI
 - **Production:** each push to `master` branch is deployed automatically
 
-## Production Release 🚀
+# Production Release 🚀
 
 > **NOTE** ℹ️ The smaller the release, the easier it gets to collect the changes and the lower the risk it may introduce.
 
