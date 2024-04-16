@@ -29,7 +29,7 @@ We are using https://caprover.com to deploy the app. You can enter our CapRover 
    Now you can "Save draft".
 
 3. Once the pull request in the step 1 passed all checks and no one complained, 
-   you can merge it.
+   you can merge it. At this point, a new deploy is launched 🚀.
 
 4. You can publish the release we drafted in the previous steps. **First, make sure you update it to point to the exact `master` branch's 
    merge commit from the pull request you just merged.**
