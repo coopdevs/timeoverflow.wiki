@@ -24,7 +24,7 @@ We are using https://caprover.com to deploy the app. You can enter our CapRover 
    increase the minor version. Increase the patch version otherwise.
 
    Finally, you can copy and paste the description you added in the pull request
-   you opened in the step 2. Or use the GitHub _autofill_ feature.
+   you opened in the step 1. Or use the GitHub _autofill_ feature.
 
    Now you can "Save draft".
 
