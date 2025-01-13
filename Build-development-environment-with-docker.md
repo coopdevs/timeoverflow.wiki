@@ -49,8 +49,10 @@ Sometimes is needed with build (full docker rebuild)
 ## User credentials seed data
 ### Admin / Superadmin
 admin@timeoverflow.org
+
 1234test 
 ### User
 ### Admin / Superadmin
 user@timeoverflow.org
+
 1234test 
