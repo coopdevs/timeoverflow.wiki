@@ -10,12 +10,8 @@ We are using https://caprover.com to deploy the app. You can enter our CapRover 
 
 > **NOTE** ℹ️ The smaller the release, the easier it gets to collect the changes and the lower the risk it may introduce.
 
-1. Open a pull request from `develop` to `master`. List the introduced pull requests
-   in its description: the ones that showed up in the search you did in the previous step. Keep in
-   mind this has to be understandable for human beings! And also fun so please,
-   consider adding a funny Gif 😂 
-
-   You can take [this pull request](https://github.com/coopdevs/timeoverflow/pull/537) as a good example.
+1. Open a pull request from `develop` to `master`. List the most relevant changes in the description. Keep in
+   mind this has to be understandable for human beings!
 
 2. [Draft a new release](https://github.com/coopdevs/timeoverflow/releases/new), from the releases section. ⚠️ Make sure
    you select `master` as its target.
